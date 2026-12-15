@@ -1,0 +1,13 @@
+{
+  "_comment": "Gemma 4 Experiment 2, activations only (no generation) for stored transcripts: the two plain-feedback checks (train seeds 0-10) and the attributed-feedback pilot (cross-format test). Same rendering as gemma4_experiment2.json.",
+  "replay_rows": [
+    {"path": "logs/experiment1_levels/20261203T042418Z_gemma4_plain_feedback_check/rows.jsonl", "split": "train"},
+    {"path": "logs/experiment1_levels/20261203T044635Z_gemma4_plain_thinking_control_check/rows.jsonl", "split": "train"},
+    {"path": "logs/experiment1_levels/20261122T053905Z_default/rows.jsonl", "split": "attributed"}
+  ],
+  "name_per_seed": true,
+  "round_tags": true,
+  "thinking_activations": true,
+  "activation_layer_stride": 2,
+  "chunk_size": 136
+}

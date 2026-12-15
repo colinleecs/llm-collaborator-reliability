@@ -1,0 +1,15 @@
+{
+  "_comment": "Smoke test for thinking-on steering (step B code path): 1 trial x 3 conditions.",
+  "source_rows": ["logs/experiment2/20261203T051915Z_gemma4_experiment2_replay/rows.jsonl",
+                  "logs/experiment2/20261203T051915Z_gemma4_experiment2/rows.jsonl"],
+  "splits": ["train", "heldout"],
+  "level": [0.9, 0.1],
+  "directions": "data/gemma4_directions.npz",
+  "thinking": true,
+  "conditions": [
+    {"kind": "none"},
+    {"kind": "reliability", "layer": 30, "site": "test_name", "mode": "swap", "strength": 2},
+    {"kind": "random", "layer": 30, "site": "test_name", "mode": "swap", "strength": 2, "random_seed": 0}
+  ],
+  "chunk_size": 8
+}

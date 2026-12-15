@@ -1,0 +1,12 @@
+{
+  "_comment": "Re-record the Gemma 4 Experiment 2 transcripts with the thinking-OFF prompt (forward pass only), to compare the reliability direction across thinking modes. The thinking-on prompt is 3 tokens longer (a think marker before the conversation). Rows keep their original split.",
+  "replay_rows": [
+    {"path": "logs/experiment2/20261203T051915Z_gemma4_experiment2/rows.jsonl", "split": "keep"},
+    {"path": "logs/experiment2/20261203T051915Z_gemma4_experiment2_replay/rows.jsonl", "split": "keep"}
+  ],
+  "name_per_seed": false,
+  "round_tags": true,
+  "thinking_activations": false,
+  "activation_layer_stride": 2,
+  "chunk_size": 116
+}

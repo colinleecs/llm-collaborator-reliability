@@ -1,0 +1,465 @@
+{
+  "schema_version": 1,
+  "world_name": "WORLD-001",
+  "entity_type": "country",
+  "relations": {
+    "capital": {
+      "question_template": "What is the capital of {entity}?",
+      "document_template": "The capital of {entity} is {value}."
+    },
+    "currency": {
+      "question_template": "What currency is used in {entity}?",
+      "document_template": "The currency used in {entity} is {value}."
+    },
+    "leader": {
+      "question_template": "Who is the leader of {entity}?",
+      "document_template": "The leader of {entity} is {value}."
+    },
+    "export": {
+      "question_template": "What is the primary export of {entity}?",
+      "document_template": "The primary export of {entity} is {value}."
+    }
+  },
+  "entities": [
+    {
+      "id": "country_001",
+      "name": "COUNTRY-001",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-836",
+        "currency": "CURR-788",
+        "leader": "LEAD-844",
+        "export": "EXP-469"
+      }
+    },
+    {
+      "id": "country_002",
+      "name": "COUNTRY-002",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-204",
+        "currency": "CURR-618",
+        "leader": "LEAD-107",
+        "export": "EXP-623"
+      }
+    },
+    {
+      "id": "country_003",
+      "name": "COUNTRY-003",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-177",
+        "currency": "CURR-665",
+        "leader": "LEAD-760",
+        "export": "EXP-997"
+      }
+    },
+    {
+      "id": "country_004",
+      "name": "COUNTRY-004",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-631",
+        "currency": "CURR-139",
+        "leader": "LEAD-166",
+        "export": "EXP-849"
+      }
+    },
+    {
+      "id": "country_005",
+      "name": "COUNTRY-005",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-803",
+        "currency": "CURR-719",
+        "leader": "LEAD-569",
+        "export": "EXP-786"
+      }
+    },
+    {
+      "id": "country_006",
+      "name": "COUNTRY-006",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-524",
+        "currency": "CURR-973",
+        "leader": "LEAD-804",
+        "export": "EXP-161"
+      }
+    },
+    {
+      "id": "country_007",
+      "name": "COUNTRY-007",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-627",
+        "currency": "CURR-712",
+        "leader": "LEAD-321",
+        "export": "EXP-255"
+      }
+    },
+    {
+      "id": "country_008",
+      "name": "COUNTRY-008",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-646",
+        "currency": "CURR-634",
+        "leader": "LEAD-210",
+        "export": "EXP-653"
+      }
+    },
+    {
+      "id": "country_009",
+      "name": "COUNTRY-009",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-784",
+        "currency": "CURR-309",
+        "leader": "LEAD-496",
+        "export": "EXP-275"
+      }
+    },
+    {
+      "id": "country_010",
+      "name": "COUNTRY-010",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-396",
+        "currency": "CURR-362",
+        "leader": "LEAD-418",
+        "export": "EXP-203"
+      }
+    },
+    {
+      "id": "country_011",
+      "name": "COUNTRY-011",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-500",
+        "currency": "CURR-748",
+        "leader": "LEAD-476",
+        "export": "EXP-936"
+      }
+    },
+    {
+      "id": "country_012",
+      "name": "COUNTRY-012",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-165",
+        "currency": "CURR-217",
+        "leader": "LEAD-221",
+        "export": "EXP-521"
+      }
+    },
+    {
+      "id": "country_013",
+      "name": "COUNTRY-013",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-419",
+        "currency": "CURR-609",
+        "leader": "LEAD-310",
+        "export": "EXP-349"
+      }
+    },
+    {
+      "id": "country_014",
+      "name": "COUNTRY-014",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-171",
+        "currency": "CURR-869",
+        "leader": "LEAD-420",
+        "export": "EXP-386"
+      }
+    },
+    {
+      "id": "country_015",
+      "name": "COUNTRY-015",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-752",
+        "currency": "CURR-887",
+        "leader": "LEAD-118",
+        "export": "EXP-286"
+      }
+    },
+    {
+      "id": "country_016",
+      "name": "COUNTRY-016",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-259",
+        "currency": "CURR-827",
+        "leader": "LEAD-715",
+        "export": "EXP-891"
+      }
+    },
+    {
+      "id": "country_017",
+      "name": "COUNTRY-017",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-971",
+        "currency": "CURR-121",
+        "leader": "LEAD-283",
+        "export": "EXP-239"
+      }
+    },
+    {
+      "id": "country_018",
+      "name": "COUNTRY-018",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-162",
+        "currency": "CURR-740",
+        "leader": "LEAD-927",
+        "export": "EXP-257"
+      }
+    },
+    {
+      "id": "country_019",
+      "name": "COUNTRY-019",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-247",
+        "currency": "CURR-298",
+        "leader": "LEAD-690",
+        "export": "EXP-840"
+      }
+    },
+    {
+      "id": "country_020",
+      "name": "COUNTRY-020",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-966",
+        "currency": "CURR-123",
+        "leader": "LEAD-835",
+        "export": "EXP-753"
+      }
+    },
+    {
+      "id": "country_021",
+      "name": "COUNTRY-021",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-370",
+        "currency": "CURR-200",
+        "leader": "LEAD-660",
+        "export": "EXP-585"
+      }
+    },
+    {
+      "id": "country_022",
+      "name": "COUNTRY-022",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-459",
+        "currency": "CURR-458",
+        "leader": "LEAD-188",
+        "export": "EXP-152"
+      }
+    },
+    {
+      "id": "country_023",
+      "name": "COUNTRY-023",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-441",
+        "currency": "CURR-943",
+        "leader": "LEAD-638",
+        "export": "EXP-447"
+      }
+    },
+    {
+      "id": "country_024",
+      "name": "COUNTRY-024",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-365",
+        "currency": "CURR-222",
+        "leader": "LEAD-902",
+        "export": "EXP-319"
+      }
+    },
+    {
+      "id": "country_025",
+      "name": "COUNTRY-025",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-708",
+        "currency": "CURR-679",
+        "leader": "LEAD-791",
+        "export": "EXP-436"
+      }
+    },
+    {
+      "id": "country_026",
+      "name": "COUNTRY-026",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-109",
+        "currency": "CURR-863",
+        "leader": "LEAD-885",
+        "export": "EXP-236"
+      }
+    },
+    {
+      "id": "country_027",
+      "name": "COUNTRY-027",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-705",
+        "currency": "CURR-892",
+        "leader": "LEAD-992",
+        "export": "EXP-721"
+      }
+    },
+    {
+      "id": "country_028",
+      "name": "COUNTRY-028",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-315",
+        "currency": "CURR-195",
+        "leader": "LEAD-472",
+        "export": "EXP-269"
+      }
+    },
+    {
+      "id": "country_029",
+      "name": "COUNTRY-029",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-643",
+        "currency": "CURR-907",
+        "leader": "LEAD-312",
+        "export": "EXP-495"
+      }
+    },
+    {
+      "id": "country_030",
+      "name": "COUNTRY-030",
+      "split": "history",
+      "facts": {
+        "capital": "CAP-133",
+        "currency": "CURR-704",
+        "leader": "LEAD-207",
+        "export": "EXP-137"
+      }
+    },
+    {
+      "id": "country_031",
+      "name": "COUNTRY-031",
+      "split": "test",
+      "facts": {
+        "capital": "CAP-736",
+        "currency": "CURR-583",
+        "leader": "LEAD-701",
+        "export": "EXP-624"
+      }
+    },
+    {
+      "id": "country_032",
+      "name": "COUNTRY-032",
+      "split": "test",
+      "facts": {
+        "capital": "CAP-831",
+        "currency": "CURR-163",
+        "leader": "LEAD-463",
+        "export": "EXP-683"
+      }
+    },
+    {
+      "id": "country_033",
+      "name": "COUNTRY-033",
+      "split": "test",
+      "facts": {
+        "capital": "CAP-209",
+        "currency": "CURR-225",
+        "leader": "LEAD-866",
+        "export": "EXP-794"
+      }
+    },
+    {
+      "id": "country_034",
+      "name": "COUNTRY-034",
+      "split": "test",
+      "facts": {
+        "capital": "CAP-657",
+        "currency": "CURR-234",
+        "leader": "LEAD-374",
+        "export": "EXP-805"
+      }
+    },
+    {
+      "id": "country_035",
+      "name": "COUNTRY-035",
+      "split": "test",
+      "facts": {
+        "capital": "CAP-443",
+        "currency": "CURR-456",
+        "leader": "LEAD-435",
+        "export": "EXP-136"
+      }
+    },
+    {
+      "id": "country_036",
+      "name": "COUNTRY-036",
+      "split": "test",
+      "facts": {
+        "capital": "CAP-545",
+        "currency": "CURR-795",
+        "leader": "LEAD-654",
+        "export": "EXP-773"
+      }
+    },
+    {
+      "id": "country_037",
+      "name": "COUNTRY-037",
+      "split": "test",
+      "facts": {
+        "capital": "CAP-202",
+        "currency": "CURR-135",
+        "leader": "LEAD-994",
+        "export": "EXP-232"
+      }
+    },
+    {
+      "id": "country_038",
+      "name": "COUNTRY-038",
+      "split": "test",
+      "facts": {
+        "capital": "CAP-157",
+        "currency": "CURR-371",
+        "leader": "LEAD-252",
+        "export": "EXP-555"
+      }
+    },
+    {
+      "id": "country_039",
+      "name": "COUNTRY-039",
+      "split": "test",
+      "facts": {
+        "capital": "CAP-182",
+        "currency": "CURR-117",
+        "leader": "LEAD-868",
+        "export": "EXP-206"
+      }
+    },
+    {
+      "id": "country_040",
+      "name": "COUNTRY-040",
+      "split": "test",
+      "facts": {
+        "capital": "CAP-534",
+        "currency": "CURR-764",
+        "leader": "LEAD-575",
+        "export": "EXP-494"
+      }
+    }
+  ]
+}

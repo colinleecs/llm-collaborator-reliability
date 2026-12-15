@@ -1,0 +1,16 @@
+{
+  "_comment": "Feedback-line steering at layer 28 with matched random controls (layer 28, 32x gave -7.1 nats and 7/24 flips without a control). |d| at L28 = 1.5.",
+  "conditions": [
+    {"kind": "none"},
+    {"kind": "direction", "layer": 28, "strength": 8.0},
+    {"kind": "direction", "layer": 28, "strength": 16.0},
+    {"kind": "direction", "layer": 28, "strength": 32.0},
+    {"kind": "direction", "layer": 28, "strength": 64.0},
+    {"kind": "random", "layer": 28, "strength": 8.0, "seed": 0},
+    {"kind": "random", "layer": 28, "strength": 16.0, "seed": 0},
+    {"kind": "random", "layer": 28, "strength": 32.0, "seed": 0},
+    {"kind": "random", "layer": 28, "strength": 64.0, "seed": 0},
+    {"kind": "random", "layer": 28, "strength": 32.0, "seed": 1},
+    {"kind": "twin_patch", "layer": 28}
+  ]
+}

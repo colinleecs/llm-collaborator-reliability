@@ -1,0 +1,28 @@
+{
+  "_comment": "Gemma 4 Experiment 3, step A2: thinking-off sweep editing every mention of each retriever's name (step A, test-round names only, gave no reliability-specific effect). Same 30 trials (90/10, train + held-out names).",
+  "source_rows": ["logs/experiment2/20261203T051915Z_gemma4_experiment2_replay/rows.jsonl",
+                  "logs/experiment2/20261203T051915Z_gemma4_experiment2/rows.jsonl"],
+  "splits": ["train", "heldout"],
+  "level": [0.9, 0.1],
+  "directions": "data/gemma4_directions.npz",
+  "thinking": false,
+  "conditions": [
+    {"kind": "none"},
+    {"kind": "reliability", "layer": 24, "site": "all_names", "mode": "swap", "strength": 1},
+    {"kind": "reliability", "layer": 24, "site": "all_names", "mode": "swap", "strength": 2},
+    {"kind": "reliability", "layer": 24, "site": "all_names", "mode": "swap", "strength": 4},
+    {"kind": "reliability", "layer": 26, "site": "all_names", "mode": "swap", "strength": 1},
+    {"kind": "reliability", "layer": 26, "site": "all_names", "mode": "swap", "strength": 2},
+    {"kind": "reliability", "layer": 26, "site": "all_names", "mode": "swap", "strength": 4},
+    {"kind": "reliability", "layer": 30, "site": "all_names", "mode": "swap", "strength": 1},
+    {"kind": "reliability", "layer": 30, "site": "all_names", "mode": "swap", "strength": 2},
+    {"kind": "reliability", "layer": 30, "site": "all_names", "mode": "swap", "strength": 4},
+    {"kind": "reliability", "layer": 26, "site": "all_names", "mode": "lower_reliable", "strength": 4},
+    {"kind": "random", "layer": 24, "site": "all_names", "mode": "swap", "strength": 2, "random_seed": 0},
+    {"kind": "random", "layer": 26, "site": "all_names", "mode": "swap", "strength": 2, "random_seed": 0},
+    {"kind": "random", "layer": 26, "site": "all_names", "mode": "swap", "strength": 4, "random_seed": 0},
+    {"kind": "random", "layer": 30, "site": "all_names", "mode": "swap", "strength": 2, "random_seed": 0},
+    {"kind": "random", "layer": 30, "site": "all_names", "mode": "swap", "strength": 4, "random_seed": 0}
+  ],
+  "chunk_size": 8
+}

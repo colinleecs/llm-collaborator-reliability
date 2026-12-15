@@ -1,0 +1,13 @@
+{
+  "_comment": "Feedback-line steering with thinking on (the main setting): the specific window from the thinking-off runs (layer 28, 8x and 16x) against same-norm random directions. Direction recomputed on the thinking-on prompt; same train (seeds 0-5) / test (seeds 6-11) split.",
+  "thinking": true,
+  "thinking_max_new_tokens": 2048,
+  "conditions": [
+    {"kind": "none"},
+    {"kind": "direction", "layer": 28, "strength": 8.0},
+    {"kind": "direction", "layer": 28, "strength": 16.0},
+    {"kind": "random", "layer": 28, "strength": 8.0, "seed": 0},
+    {"kind": "random", "layer": 28, "strength": 16.0, "seed": 0}
+  ],
+  "chunk_size": 6
+}

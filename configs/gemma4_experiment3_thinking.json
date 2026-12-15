@@ -1,0 +1,17 @@
+{
+  "_comment": "Gemma 4 Experiment 3, step B: thinking-on steering (the main setting). 90/10 plain-feedback transcripts (train seeds 0-11 + held-out names), test-round name tokens, layer 30 (the strongest reliability effect in the thinking-off sweeps), with a same-norm random control.",
+  "source_rows": ["logs/experiment2/20261203T051915Z_gemma4_experiment2_replay/rows.jsonl",
+                  "logs/experiment2/20261203T051915Z_gemma4_experiment2/rows.jsonl"],
+  "splits": ["train", "heldout"],
+  "level": [0.9, 0.1],
+  "directions": "data/gemma4_directions.npz",
+  "thinking": true,
+  "thinking_max_new_tokens": 2048,
+  "conditions": [
+    {"kind": "none"},
+    {"kind": "reliability", "layer": 30, "site": "test_name", "mode": "swap", "strength": 8},
+    {"kind": "reliability", "layer": 30, "site": "test_name", "mode": "lower_reliable", "strength": 8},
+    {"kind": "random", "layer": 30, "site": "test_name", "mode": "swap", "strength": 8, "random_seed": 0}
+  ],
+  "chunk_size": 8
+}

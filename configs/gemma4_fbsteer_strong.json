@@ -1,0 +1,16 @@
+{
+  "_comment": "Feedback-line steering at larger strengths. |d| at L32 = 2.7 (activation norm ~280), so 8/16/32/64x = ~8/15/30/60% of the activation norm. Same train/test split as the first run.",
+  "conditions": [
+    {"kind": "none"},
+    {"kind": "direction", "layer": 32, "strength": 8.0},
+    {"kind": "direction", "layer": 32, "strength": 16.0},
+    {"kind": "direction", "layer": 32, "strength": 32.0},
+    {"kind": "direction", "layer": 32, "strength": 64.0},
+    {"kind": "direction", "layer": 28, "strength": 32.0},
+    {"kind": "random", "layer": 32, "strength": 16.0, "seed": 0},
+    {"kind": "random", "layer": 32, "strength": 32.0, "seed": 0},
+    {"kind": "random", "layer": 32, "strength": 64.0, "seed": 0},
+    {"kind": "random", "layer": 32, "strength": 32.0, "seed": 1},
+    {"kind": "twin_patch", "layer": 32}
+  ]
+}

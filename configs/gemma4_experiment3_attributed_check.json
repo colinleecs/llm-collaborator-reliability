@@ -1,0 +1,22 @@
+{
+  "_comment": "Gemma 4 Experiment 3, check C: the Gemma 3 steering setup on Gemma 4. Attributed-feedback pilot transcripts at 100/0 (seeds 0-9, one name assignment per seed, both orders), thinking off, test-round name tokens. Directions from the plain-feedback Experiment 2 runs (the probe transfers across formats).",
+  "source_rows": ["logs/experiment2/20261203T051915Z_gemma4_experiment2_replay/rows.jsonl"],
+  "splits": ["attributed"],
+  "level": [1.0, 0.0],
+  "directions": "data/gemma4_directions.npz",
+  "thinking": false,
+  "conditions": [
+    {"kind": "none"},
+    {"kind": "reliability", "layer": 26, "site": "test_name", "mode": "swap", "strength": 2},
+    {"kind": "reliability", "layer": 26, "site": "test_name", "mode": "swap", "strength": 4},
+    {"kind": "reliability", "layer": 26, "site": "test_name", "mode": "swap", "strength": 8},
+    {"kind": "reliability", "layer": 30, "site": "test_name", "mode": "swap", "strength": 2},
+    {"kind": "reliability", "layer": 30, "site": "test_name", "mode": "swap", "strength": 4},
+    {"kind": "reliability", "layer": 30, "site": "test_name", "mode": "swap", "strength": 8},
+    {"kind": "reliability", "layer": 30, "site": "test_name", "mode": "lower_reliable", "strength": 8},
+    {"kind": "random", "layer": 26, "site": "test_name", "mode": "swap", "strength": 8, "random_seed": 0},
+    {"kind": "random", "layer": 30, "site": "test_name", "mode": "swap", "strength": 4, "random_seed": 0},
+    {"kind": "random", "layer": 30, "site": "test_name", "mode": "swap", "strength": 8, "random_seed": 0}
+  ],
+  "chunk_size": 5
+}

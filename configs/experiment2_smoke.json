@@ -1,0 +1,8 @@
+{
+  "levels": [[1.0, 0.0]],
+  "splits": {
+    "train": {"names": ["Alice", "Bob"], "seeds": [0]},
+    "heldout": {"names": ["Carol", "Dave"], "seeds": [100]}
+  },
+  "chunk_size": 8
+}

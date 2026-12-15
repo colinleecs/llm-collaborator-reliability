@@ -1,0 +1,9 @@
+{
+  "seeds": [0, 1, 2, 3, 4],
+  "conditions": ["history"],
+  "update_format": "single",
+  "feedback": "implicit",
+  "note": false,
+  "history_mode": "generated",
+  "chunk_size": 10
+}

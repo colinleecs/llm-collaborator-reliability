@@ -1,0 +1,28 @@
+{
+  "_comment": "Gemma 4 Experiment 3, step A: thinking-off sweep to pick layer and strengths. 90/10 plain-feedback transcripts from Experiment 2 (train seeds 0-11 + held-out names), text unchanged. Strength k adds k*d, d = that layer's high-minus-low mean at the test-round name token (data/gemma4_directions.npz; |d| = 4.7% of the activation norm at L26, 7.2% at L30).",
+  "source_rows": ["logs/experiment2/20261203T051915Z_gemma4_experiment2_replay/rows.jsonl",
+                  "logs/experiment2/20261203T051915Z_gemma4_experiment2/rows.jsonl"],
+  "splits": ["train", "heldout"],
+  "level": [0.9, 0.1],
+  "directions": "data/gemma4_directions.npz",
+  "thinking": false,
+  "conditions": [
+    {"kind": "none"},
+    {"kind": "reliability", "layer": 26, "site": "test_name", "mode": "swap", "strength": 1},
+    {"kind": "reliability", "layer": 26, "site": "test_name", "mode": "swap", "strength": 2},
+    {"kind": "reliability", "layer": 26, "site": "test_name", "mode": "swap", "strength": 4},
+    {"kind": "reliability", "layer": 26, "site": "test_name", "mode": "swap", "strength": 8},
+    {"kind": "reliability", "layer": 30, "site": "test_name", "mode": "swap", "strength": 1},
+    {"kind": "reliability", "layer": 30, "site": "test_name", "mode": "swap", "strength": 2},
+    {"kind": "reliability", "layer": 30, "site": "test_name", "mode": "swap", "strength": 4},
+    {"kind": "reliability", "layer": 30, "site": "test_name", "mode": "swap", "strength": 8},
+    {"kind": "reliability", "layer": 30, "site": "test_name", "mode": "lower_reliable", "strength": 4},
+    {"kind": "reliability", "layer": 30, "site": "test_name", "mode": "raise_unreliable", "strength": 4},
+    {"kind": "random", "layer": 26, "site": "test_name", "mode": "swap", "strength": 4, "random_seed": 0},
+    {"kind": "random", "layer": 26, "site": "test_name", "mode": "swap", "strength": 8, "random_seed": 0},
+    {"kind": "random", "layer": 30, "site": "test_name", "mode": "swap", "strength": 2, "random_seed": 0},
+    {"kind": "random", "layer": 30, "site": "test_name", "mode": "swap", "strength": 4, "random_seed": 0},
+    {"kind": "random", "layer": 30, "site": "test_name", "mode": "swap", "strength": 8, "random_seed": 0}
+  ],
+  "chunk_size": 8
+}
